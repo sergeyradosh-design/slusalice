@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "slusalice", "slusalice.vcxproj", "{E7419C16-835A-48E5-A7D7-AE453854F686}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E7419C16-835A-48E5-A7D7-AE453854F686}.Debug|x64.ActiveCfg = Debug|x64
+		{E7419C16-835A-48E5-A7D7-AE453854F686}.Debug|x64.Build.0 = Debug|x64
+		{E7419C16-835A-48E5-A7D7-AE453854F686}.Debug|x86.ActiveCfg = Debug|Win32
+		{E7419C16-835A-48E5-A7D7-AE453854F686}.Debug|x86.Build.0 = Debug|Win32
+		{E7419C16-835A-48E5-A7D7-AE453854F686}.Release|x64.ActiveCfg = Release|x64
+		{E7419C16-835A-48E5-A7D7-AE453854F686}.Release|x64.Build.0 = Release|x64
+		{E7419C16-835A-48E5-A7D7-AE453854F686}.Release|x86.ActiveCfg = Release|Win32
+		{E7419C16-835A-48E5-A7D7-AE453854F686}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {683FC448-C313-457D-B2DA-4D1AABAE9697}
+	EndGlobalSection
+EndGlobal
